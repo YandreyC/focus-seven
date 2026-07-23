@@ -1,6 +1,19 @@
-# 🎯 Focus7 
+# 🎯 Focus Seven
+
+![Versión](https://img.shields.io/github/v/release/YandreyC/focus-seven?style=for-the-badge&label=Versi%C3%B3n&color=blue)
+[![Descargar APK](https://img.shields.io/github/v/release/YandreyC/focus-seven?style=for-the-badge&label=Descargar%20APK&color=238636&logo=android&logoColor=white)](https://github.com/YandreyC/focus-seven/releases/latest)
 
 Un organizador de tareas y entregables semanales ligero, visual y enfocado en la productividad sin distracciones. Esta aplicación fue diseñada bajo un enfoque **offline-first**, lo que significa que no requiere conexión a internet, cuentas en la nube ni configuraciones complejas; todo tu progreso se almacena de forma segura y veloz directamente en el dispositivo.
+
+---
+
+## 🚀 Instalación y Descarga
+
+¡Prueba **Focus7** directamente en tu teléfono Android!
+
+1. Haz clic en el botón **Descargar APK** (o dirígete a la sección de [Releases de GitHub](https://github.com/YandreyC/focus-seven/releases/latest)).
+2. Descarga el archivo `.apk` de la última versión disponible.
+3. Abre el archivo descargado en tu dispositivo e instálalo *(si tu teléfono lo solicita, permite la instalación de fuentes desconocidas)*.
 
 ---
 
